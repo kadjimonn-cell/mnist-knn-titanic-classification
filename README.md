@@ -1,6 +1,6 @@
 # K-Nearest Neighbors for Handwritten Digit Recognition, One-Pixel Shift Augmentation, and Titanic Survival Prediction
 
-Research Paper No. 05. Working paper by Adjimon Kouatonou, MBA, Mercy University. ORCID: https://orcid.org/0009-0005-5500-4919. DOI: https://doi.org/10.5281/zenodo.25059065.
+Research Paper No. 05. Working paper by Adjimon Kouatonou, MBA, Mercy University. ORCID: https://orcid.org/0009-0005-5500-4919. DOI: https://doi.org/10.5281/zenodo.25168287.
 
 - Study 1: K-Nearest Neighbors tuned by grid search (four neighbors, distance weighting) reaches 97.14% test accuracy on MNIST, with 286 errors out of 10,000 test images. Notebook: https://colab.research.google.com/drive/1Jde3GnbnoWqLkqGLezLVtlotEtqvHsWI
 - Study 2: One-pixel shift augmentation grows training from 60,000 to 300,000 images and lifts accuracy to 97.63%, cutting errors from 286 to 237. Notebook: https://colab.research.google.com/drive/1dmZHymtCByIxMhGcaRuu4hLBAPm4V52r
