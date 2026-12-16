@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "K-Nearest Neighbors for Handwritten Digit Recognition, One-Pixel Shift Augmentation, and Titanic Survival Prediction"
+type: dataset
+authors:
+  - family-names: Kouatonou
+    given-names: Adjimon
+    affiliation: "Mercy University"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+date-released: 2026-12-08
+version: "2.0"
+doi: 10.5281/zenodo.25168287
+url: "https://doi.org/10.5281/zenodo.25168287"
+repository-code: "https://github.com/kadjimonn-cell/mnist-knn-titanic-classification"
+license: CC-BY-4.0
+keywords:
+  - K-Nearest Neighbors
+  - MNIST
+  - handwritten digit recognition
+  - data augmentation
+  - Titanic
+  - Random Forest
+  - classification
