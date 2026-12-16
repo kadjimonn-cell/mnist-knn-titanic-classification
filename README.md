@@ -10,3 +10,7 @@ LinkedIn Article: https://www.linkedin.com/pulse/k-nearest-neighbors-handwritten
 Medium: https://medium.com/@adjimonkouatonou/k-nearest-neighbors-for-handwritten-digit-recognition-one-pixel-shift-augmentation-and-titanic-62b8a5128b67
 ResearchGate: https://www.researchgate.net/publication/419058244_K-Nearest_Neighbors_for_Handwritten_Digit_Recognition_One-Pixel_Shift_Augmentation_and_Titanic_Survival_Prediction
 All research: https://kadjimonn-cell.github.io/
+Academia.edu: https://www.academia.edu/183970633/K_Nearest_Neighbors_for_Handwritten_Digit_Recognition_One_Pixel_Shift_Augmentation_and_Titanic_Survival_Prediction
+Google Scholar: https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
+LinkedIn newsletter edition: https://www.linkedin.com/pulse/k-nearest-neighbors-handwritten-digit-recognition-shift-kouatonou--orsuf/
+License: CC BY 4.0 (see LICENSE). Citation: see CITATION.cff.
